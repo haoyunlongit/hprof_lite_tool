@@ -1,0 +1,7 @@
+.DS_Store
+/.gocache/
+/hprof
+
+# Real heap dumps may contain application and user data.
+*.hprof
+*.hprof.gz
